@@ -1,0 +1,24 @@
+# Bağımlılıklar
+/vendor/
+node_modules/
+
+# Ortam dosyaları
+.env
+.env.local
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# Log dosyaları
+*.log
+/logs/
+
+# Geçici dosyalar
+*.tmp
+*.bak
+*.swp
